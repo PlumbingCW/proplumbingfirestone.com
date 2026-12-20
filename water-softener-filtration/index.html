@@ -21,6 +21,24 @@
 <style id="native-body-dispatch-spacing">
 main [data-body-dispatch-native], body [data-body-dispatch-native] { margin-block: clamp(1.1rem, 2.4vw, 1.8rem); }
 </style>
+<style id="early-dispatch-local-spacing">
+[data-dispatch-tighten] { box-sizing:border-box; max-inline-size:100%; margin-block:clamp(1rem,1.65vw,1.4rem) !important; }
+[data-dispatch-attach] { margin-block-end:0 !important; }
+.content-main > [data-dispatch-tighten], .main-col > [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-trim-previous] { padding-block-end:clamp(.8rem,1.18vw,1.05rem) !important; margin-block-end:0 !important; }
+[data-dispatch-trim-next] { padding-block-start:clamp(.8rem,1.18vw,1.05rem) !important; margin-block-start:0 !important; }
+[data-dispatch-trim-top] { margin-block-start:clamp(.5rem,.8vw,.8rem) !important; }
+[data-dispatch-trim-end] { margin-block-end:clamp(.5rem,.8vw,.8rem) !important; }
+[data-dispatch-accept] { padding-block-end:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-receive] { padding-block-start:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-solo] [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-solo] + [data-dispatch-join="start"] { padding-block-start:clamp(1rem,1.6vw,1.35rem) !important; }
+[data-dispatch-edge="end"] { margin-block-end:0 !important; }
+[data-dispatch-edge="start"] { margin-block-start:0 !important; }
+[data-dispatch-join="end"] { padding-block-end:clamp(.25rem,.7vw,.55rem) !important; margin-block-end:0 !important; }
+[data-dispatch-join="start"] { padding-block-start:clamp(.25rem,.7vw,.55rem) !important; margin-block-start:0 !important; }
+[data-dispatch-solo] { padding-block:0 !important; margin-block:0 !important; }
+</style>
 </head><body>
 <a class="skip" href="#main">Skip to main content</a>
 <div class="topbar"><div class="wrap"><span><b>24/7 emergency plumbers</b><span class="hide-m"> in Firestone, CO and nearby towns</span></span><a href="tel:13035523896">(303) 552-3896</a></div></div>
@@ -42,7 +60,9 @@ main [data-body-dispatch-native], body [data-body-dispatch-native] { margin-bloc
 <h3>More</h3><ul><li><a href="/blog/">Blog</a></li><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li></ul>
 <a class="btn" href="tel:13035523896">Call 24/7: (303) 552-3896</a></div>
 <div class="pagehead has-hero"><img alt="Water softener resin tank and brine tank in a garage next to copper supply pipes" class="hero-bg" decoding="async" fetchpriority="high" height="900" src="/assets/hero-water-softener-filtration.webp" width="1600"/><div class="wrap"><div><div class="crumb"><a href="/">Home</a> / <a href="/services/">Services</a> / <a href="/water-softener-filtration/">Water Softener and Filtration</a></div><h1>Water Softener and Filtration in Firestone, CO</h1><p class="sub">Check your water report before you buy equipment, because soft water changes the answer.</p><div class="chips"><span class="chip">Local plumbers</span><span class="chip">Test before you buy</span><span class="chip">Clear price before work starts</span><span class="chip">Serving Firestone and nearby towns</span></div></div>
-<div class="herocall"><div class="lbl">Talk to a plumber</div><div class="num">(303) 552-3896</div><a class="btn" href="tel:13035523896">Call Now</a></div></div></div><main id="main"><section class="sec"><div class="wrap twocol"><article><div class="lede"><p>Per its 2025 report, Central Weld County Water District averaged 33 mg/L of hardness, a level it calls soft, since anything under 60 mg/L counts as soft. That matters for anyone shopping for a water softener in Firestone, CO. A softener removes hardness minerals, so if your water has few, a softener may add cost and maintenance without much benefit.</p><p>Filtration answers a different question. A filter targets specific things such as chlorine taste, sediment or lead, and each filter type has its own limits. The sensible order is to learn what is in your water, then choose the equipment, and a local plumber can install either one.</p><p>Residents in ZIP codes 80504 and 80520 may be on different supply sources, so check which one serves your address before spending anything.</p></div><div class="blk insight"><div class="midcta" data-body-dispatch-native="true"><div><h3>Unsure what your water needs?</h3><p>Call and a plumber will walk through the report with you.</p></div><a class="btn" href="tel:13035523896">Call (303) 552-3896</a></div>
+<div class="herocall"><div class="lbl">Talk to a plumber</div><div class="num">(303) 552-3896</div><a class="btn" href="tel:13035523896">Call Now</a></div></div></div><main id="main"><section class="sec"><div class="wrap twocol"><article><div class="lede" data-dispatch-accept><p>Per its 2025 report, Central Weld County Water District averaged 33 mg/L of hardness, a level it calls soft, since anything under 60 mg/L counts as soft. That matters for anyone shopping for a water softener in Firestone, CO. A softener removes hardness minerals, so if your water has few, a softener may add cost and maintenance without much benefit.</p><p>Filtration answers a different question. A filter targets specific things such as chlorine taste, sediment or lead, and each filter type has its own limits. The sensible order is to learn what is in your water, then choose the equipment, and a local plumber can install either one.</p><p>Residents in ZIP codes 80504 and 80520 may be on different supply sources, so check which one serves your address before spending anything.</p>
+<div class="midcta" data-body-dispatch-native="true" data-dispatch-tighten data-dispatch-attach><div><h3>Unsure what your water needs?</h3><p>Call and a plumber will walk through the report with you.</p></div><a class="btn" href="tel:13035523896">Call (303) 552-3896</a></div>
+</div><div class="blk insight" data-dispatch-edge="start" data-dispatch-receive>
 <h2>Do you need a softener at all?</h2><p>Hardness is the dissolved calcium and magnesium that leaves scale on heaters, faucets and glass. At 33 mg/L, CWCWD water sits well under the district's own line for soft water, so heavy scale buildup is less likely for homes it serves. A softener there would mostly address a problem that may not exist. A <a href="/tankless-water-heater/">tankless water heater</a> also scales more slowly in soft water, though it still needs flushing.</p><p>Test before you buy. A simple test strip or lab sample tells you your hardness, and the report from your supplier says what the water is when it leaves the plant.</p></div>
 <section class="leadsmart-intake" id="leadsmart-intake-brand" aria-labelledby="leadsmart-intake-brand-title">
 <h2 id="leadsmart-intake-brand-title">Which water treatment system is it?</h2>

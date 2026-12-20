@@ -31,6 +31,24 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 <style id="native-body-dispatch-spacing">
 main [data-body-dispatch-native], body [data-body-dispatch-native] { margin-block: clamp(1.1rem, 2.4vw, 1.8rem); }
 </style>
+<style id="early-dispatch-local-spacing">
+[data-dispatch-tighten] { box-sizing:border-box; max-inline-size:100%; margin-block:clamp(1rem,1.65vw,1.4rem) !important; }
+[data-dispatch-attach] { margin-block-end:0 !important; }
+.content-main > [data-dispatch-tighten], .main-col > [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-trim-previous] { padding-block-end:clamp(.8rem,1.18vw,1.05rem) !important; margin-block-end:0 !important; }
+[data-dispatch-trim-next] { padding-block-start:clamp(.8rem,1.18vw,1.05rem) !important; margin-block-start:0 !important; }
+[data-dispatch-trim-top] { margin-block-start:clamp(.5rem,.8vw,.8rem) !important; }
+[data-dispatch-trim-end] { margin-block-end:clamp(.5rem,.8vw,.8rem) !important; }
+[data-dispatch-accept] { padding-block-end:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-receive] { padding-block-start:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-solo] [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-solo] + [data-dispatch-join="start"] { padding-block-start:clamp(1rem,1.6vw,1.35rem) !important; }
+[data-dispatch-edge="end"] { margin-block-end:0 !important; }
+[data-dispatch-edge="start"] { margin-block-start:0 !important; }
+[data-dispatch-join="end"] { padding-block-end:clamp(.25rem,.7vw,.55rem) !important; margin-block-end:0 !important; }
+[data-dispatch-join="start"] { padding-block-start:clamp(.25rem,.7vw,.55rem) !important; margin-block-start:0 !important; }
+[data-dispatch-solo] { padding-block:0 !important; margin-block:0 !important; }
+</style>
 </head><body>
 <a class="skip" href="#main">Skip to main content</a>
 <div class="topbar"><div class="wrap"><span><b>24/7 emergency plumbers</b><span class="hide-m"> in Firestone, CO and nearby towns</span></span><a href="tel:13035523896">(303) 552-3896</a></div></div>
@@ -54,7 +72,9 @@ main [data-body-dispatch-native], body [data-body-dispatch-native] { margin-bloc
 <div class="pagehead has-hero"><img alt="Gloved hands using a wrench to service a kitchen sink faucet" class="hero-bg" decoding="async" fetchpriority="high" height="800" src="/assets/hero-faucet-repair.webp" width="1200"/><div class="wrap"><div><div class="crumb"><a href="/">Home</a> / <a href="/services/">Services</a> / <a href="/faucet-repair/">Faucet Repair</a></div><span class="badge">24/7 Emergency Line Open</span><br/><h1>Emergency Faucet Repair in Firestone, CO</h1>
 <div class="service-hero-early-call"><a class="btn" href="tel:13035523896">Call (303) 552-3896</a></div>
 <p class="service-hero-intake">When you call, tell us which fixture is affected and where you see the leak or loss of flow.</p><p class="sub">A drip can wait for a weekday, but a valve that will not close cannot.</p><div class="chips"><span class="chip">Phones staffed 24/7</span><span class="chip">Price agreed before work</span><span class="chip">Serving Firestone and nearby towns</span></div></div>
-<div class="herocall"><div class="lbl">Talk to a plumber</div><div class="num">(303) 552-3896</div><a class="btn" href="tel:13035523896">Call Now</a></div></div></div><main id="main"><section class="sec"><div class="wrap twocol"><article><div class="lede"><p>Faucet repair in Firestone, CO covers dripping spouts, worn cartridges, leaking handles, shower valves and the small shutoff valves under sinks. It becomes an emergency when a valve will not close and water keeps running. Our 24/7 line takes those calls, and the first move while you wait is the main shutoff for the house.</p><p>Every fixture has two ways to stop the water: its own valve and the main. Under a sink you will find two small handles. If they spin without slowing the flow, or feel gritty and stiff, leave them alone and close the main instead.</p><p>Houses in ZIP codes 80504 and 80520 mostly date from after 2000, so many faucet problems here come from worn cartridges and supply valves, not rusted pipe. Cartridges are model-specific, so read the brand off the fixture or take a photo before you call.</p></div><div class="blk"><div class="midcta" data-body-dispatch-native="true"><div><h3>Valve stuck open? Call now</h3><p>Close the main, then call. We answer 24/7.</p></div><a class="btn" href="tel:13035523896">Call (303) 552-3896</a></div>
+<div class="herocall"><div class="lbl">Talk to a plumber</div><div class="num">(303) 552-3896</div><a class="btn" href="tel:13035523896">Call Now</a></div></div></div><main id="main"><section class="sec"><div class="wrap twocol"><article><div class="lede" data-dispatch-accept><p>Faucet repair in Firestone, CO covers dripping spouts, worn cartridges, leaking handles, shower valves and the small shutoff valves under sinks. It becomes an emergency when a valve will not close and water keeps running. Our 24/7 line takes those calls, and the first move while you wait is the main shutoff for the house.</p><p>Every fixture has two ways to stop the water: its own valve and the main. Under a sink you will find two small handles. If they spin without slowing the flow, or feel gritty and stiff, leave them alone and close the main instead.</p><p>Houses in ZIP codes 80504 and 80520 mostly date from after 2000, so many faucet problems here come from worn cartridges and supply valves, not rusted pipe. Cartridges are model-specific, so read the brand off the fixture or take a photo before you call.</p>
+<div class="midcta" data-body-dispatch-native="true" data-dispatch-tighten data-dispatch-attach><div><h3>Valve stuck open? Call now</h3><p>Close the main, then call. We answer 24/7.</p></div><a class="btn" href="tel:13035523896">Call (303) 552-3896</a></div>
+</div><div class="blk" data-dispatch-edge="start" data-dispatch-receive>
 <h2>Where the drip is coming from tells you the repair</h2><p>Water at the spout tip usually means a worn cartridge, washer or valve seat inside the faucet body. Water at the base of the handle points to an O-ring or a loose packing nut. Water under the sink may be a cracked supply line or a weeping valve, and a wet cabinet floor deserves a look soon.</p><p>Water inside a wall behind a shower or tub points to the valve body or the pipe feeding it. That is the one drip we ask you to treat as urgent, because it can stain and rot framing before you see it.</p></div>
 <section class="leadsmart-intake" id="leadsmart-intake-f0" aria-labelledby="leadsmart-intake-f0-title">
 <h2 id="leadsmart-intake-f0-title">Faucet repair, replacement and new sink connections</h2>
